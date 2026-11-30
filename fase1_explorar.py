@@ -29,4 +29,3 @@ print('Para cada vizinho de Arad: custo da estrada e h(vizinho)')
 for vizinho, custo in mapa_romenia['Arad']:
     h = heuristica_bucareste[vizinho]
     print(f' {vizinho:<10} estrada = {custo:>3} km h = {h:>3} km')
-
