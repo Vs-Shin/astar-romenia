@@ -14,18 +14,6 @@ def custo_do_caminho(caminho):
         total = total + custo_da_estrada(caminho[i], caminho[i + 1])
     return total
 
-print('Arad -> Sibiu custa', custo_da_estrada('Arad', 'Sibiu'), 'km')
-print('Arad -> Bucharest custa', custo_da_estrada('Arad', 'Bucharest'), 
-      '(não existe estrada direta)')
-
-por_fagaras = ['Arad', 'Sibiu', 'Fagaras', 'Bucharest']
-por_pitesti = ['Arad', 'Sibiu', 'Rimnicu Vilcea', 'Pitesti', 'Bucharest']
-print()
-print('Caminho por Fagaras:', ' -> '.join(por_fagaras))
-print(' custo =', custo_do_caminho(por_fagaras), 'km')
-print('Caminho por Pitesti:', ' -> '.join(por_pitesti))
-print(' custo =', custo_do_caminho(por_pitesti), 'km')
-
 def mostrar_g_h_f(caminho):
     """Para cada cidade do caminho imprime g (já andado), h (falta) e f = g + h."""
     print(f' {"cidade":<15} {"g(n)":>5} {"h(n)":>5} {"f(n)":>5}')
@@ -36,9 +24,23 @@ def mostrar_g_h_f(caminho):
         f = g + h
         print(f' {cidade:<15} {g:>5} {h:>5} {f:>5}')
 
-print()
-print('Valores ao longo do caminho por Fagaras:')
-mostrar_g_h_f(por_fagaras)
-print()
-print('Valores ao longo do caminho por Pitesti:')
-mostrar_g_h_f(por_pitesti)
+
+if __name__ == "__main__":
+    print('Arad -> Sibiu custa', custo_da_estrada('Arad', 'Sibiu'), 'km')
+    print('Arad -> Bucharest custa', custo_da_estrada('Arad', 'Bucharest'), 
+          '(não existe estrada direta)')
+
+    por_fagaras = ['Arad', 'Sibiu', 'Fagaras', 'Bucharest']
+    por_pitesti = ['Arad', 'Sibiu', 'Rimnicu Vilcea', 'Pitesti', 'Bucharest']
+    print()
+    print('Caminho por Fagaras:', ' -> '.join(por_fagaras))
+    print(' custo =', custo_do_caminho(por_fagaras), 'km')
+    print('Caminho por Pitesti:', ' -> '.join(por_pitesti))
+    print(' custo =', custo_do_caminho(por_pitesti), 'km')
+
+    print()
+    print('Valores ao longo do caminho por Fagaras:')
+    mostrar_g_h_f(por_fagaras)
+    print()
+    print('Valores ao longo do caminho por Pitesti:')
+    mostrar_g_h_f(por_pitesti)
