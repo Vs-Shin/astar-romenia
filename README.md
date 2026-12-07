@@ -12,7 +12,7 @@ Implementação passo a passo do algoritmo de busca **$A^*$** em Python, de Arad
 Clone o repositório, acesse a pasta e execute o programa principal:
 
 ```bash
-git clone [https://github.com/Vs-Shin/astar-romenia.git](https://github.com/Vs-Shin/astar-romenia.git)
+git clone https://github.com/Vs-Shin/astar-romenia.git
 cd astar-romenia
 python a_estrela.py
 ```
